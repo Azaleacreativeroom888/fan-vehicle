@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>重機一覧メモ | のりものノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --teal: #008b8b;
+  --teal-deep: #005f5f;
+  --sand: #deb887;
+  --sand-light: #f3e3c9;
+  --ink: #0d3535;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Yu Gothic", sans-serif;
+  background: var(--sand);
+  color: var(--ink);
+  line-height: 1.9;
+}
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--teal-deep); outline-offset: 3px; }
+
+/* header */
+header { background: var(--teal); color: var(--sand-light); position: sticky; top: 0; z-index: 10; }
+.bar {
+  max-width: 960px; margin: 0 auto; padding: 12px 20px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+}
+.logo { font-weight: 900; font-size: 1.3rem; text-decoration: none; letter-spacing: .08em; }
+nav ul { list-style: none; display: flex; gap: 6px; flex-wrap: wrap; }
+nav a { display: block; padding: 4px 14px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: .95rem; }
+nav a:hover { background: rgba(243,227,201,.2); }
+nav a[aria-current="page"] { background: var(--sand); color: var(--teal-deep); }
+
+/* page title */
+.title { background: var(--teal); color: var(--sand-light); padding: 40px 20px 32px; }
+.title-inner { max-width: 960px; margin: 0 auto; }
+.title h1 { font-size: clamp(1.8rem, 6vw, 2.6rem); font-weight: 900; letter-spacing: .06em; }
+.title p { margin-top: 6px; }
+
+main { max-width: 960px; margin: 0 auto; padding: 40px 20px 24px; }
+
+/* list */
+.machines { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+.machine {
+  background: var(--sand-light); border-left: 12px solid var(--teal);
+  border-radius: 6px 14px 14px 6px; padding: 16px 20px 18px;
+}
+.machine h2 { font-size: 1.2rem; font-weight: 900; color: var(--teal-deep); line-height: 1.5; }
+.machine p { margin-top: 4px; font-size: .95rem; line-height: 1.8; }
+
+.back { display: inline-block; margin-top: 36px; font-weight: 700; color: var(--teal-deep); }
+
+footer { background: var(--teal); color: var(--sand-light); text-align: center; padding: 22px 20px; margin-top: 56px; font-size: .9rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="logo" href="index.html">のりものノート</a>
+    <nav aria-label="メインメニュー">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="blog.html">ブログ</a></li>
+        <li><a href="gallery.html" aria-current="page">ギャラリー</a></li>
+        <li><a href="about.html">このサイトについて</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="title">
+  <div class="title-inner">
+    <h1>重機一覧メモ</h1>
+    <p>工事現場で働く重機の名前と、それぞれの役割をまとめました。</p>
+  </div>
+</section>
+
+<main>
+  <ul class="machines">
+    <li class="machine">
+      <h2>油圧ショベル（ショベルカー）</h2>
+      <p>アームの先のバケットで、土を掘ったりすくったりする重機。バケットを付け替えると、岩を砕いたり建物を壊したりもできます。</p>
+    </li>
+    <li class="machine">
+      <h2>ブルドーザー</h2>
+      <p>車体の前の大きな板（排土板）で、土や砂を押して運ぶ重機。キャタピラで走るので、でこぼこの地面や急な坂にも強いです。</p>
+    </li>
+    <li class="machine">
+      <h2>ホイールローダー</h2>
+      <p>前についたバケットで、土や砂利をすくってダンプトラックに積み込む重機。タイヤで走るため、道路を自走できるのが特徴です。</p>
+    </li>
+    <li class="machine">
+      <h2>ダンプトラック</h2>
+      <p>荷台を斜めに傾けて、積んだ土や砂利を一気に降ろせるトラック。工事現場や鉱山で土砂の運搬に使われます。</p>
+    </li>
+    <li class="machine">
+      <h2>ラフテレーンクレーン</h2>
+      <p>でこぼこの地面でも走れるタイヤ式のクレーン。ブームが伸び縮みして、鉄骨や機械などの重い荷物を吊り上げます。</p>
+    </li>
+    <li class="machine">
+      <h2>クローラークレーン</h2>
+      <p>キャタピラで動く大型のクレーン。安定感があり、とても重いものや高い場所への荷揚げに向いています。</p>
+    </li>
+    <li class="machine">
+      <h2>タワークレーン</h2>
+      <p>高い塔の上に腕がついた、工事現場に立てて使うクレーン。高層ビルの建設で、資材を高い場所まで運びます。</p>
+    </li>
+    <li class="machine">
+      <h2>コンクリートミキサー車</h2>
+      <p>荷台のドラムを回し続けて、生コンクリートが固まらないように運ぶ車。現場に着くと、ドラムの中身を流し出します。</p>
+    </li>
+    <li class="machine">
+      <h2>コンクリートポンプ車</h2>
+      <p>生コンクリートを、長いアームとパイプで高い場所や遠い場所まで送り出す車。ビルの上の階にも流し込めます。</p>
+    </li>
+    <li class="machine">
+      <h2>ロードローラー</h2>
+      <p>重い鉄のローラーで、土やアスファルトを押して平らに固める重機。道路を作るときの仕上げに活躍します。</p>
+    </li>
+    <li class="machine">
+      <h2>モーターグレーダー</h2>
+      <p>車体の中ほどにある長い刃で、地面を平らにならす重機。道路の路面をきれいに整えるのが得意です。</p>
+    </li>
+    <li class="machine">
+      <h2>フォークリフト</h2>
+      <p>前の2本の爪（フォーク）で荷物を持ち上げて運ぶ車。倉庫や工場で、パレットに載せた荷物の積み下ろしに使います。</p>
+    </li>
+  </ul>
+
+  <a class="back" href="gallery.html">← ギャラリーに戻る</a>
+</main>
+
+<footer>&copy; のりものノート</footer>
+
+</body>
+</html>
